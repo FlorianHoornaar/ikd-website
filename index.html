@@ -33,7 +33,7 @@
       <h1>Je leert elkaar kennen als je samen iets doet.</h1>
       <p>Het lokale netwerk voor <span style="white-space:nowrap">ICT-professionals</span> en <span style="white-space:nowrap">-ondernemers</span> in en rond Delft. Sinds 2003.</p>
       <div class="actions">
-        <a class="btn" href="#bijeenkomst">Volgende bijeenkomst: 7 december</a>
+        <a class="btn" href="#bijeenkomst" id="hero-volgende">Volgende bijeenkomst: 4 januari</a>
         <a class="btn ghost" href="bijeenkomsten.ics" download>Zet alle maandagen in je agenda</a>
       </div>
     </div>
@@ -43,13 +43,15 @@
     <div class="wrap next">
       <div>
         <div class="eyebrow">Volgende bijeenkomst</div>
-        <p class="date-big">Maandag 7 december<small>17.00 – 19.00 uur · Vakwerkhuis, Delft</small></p>
-        <p class="lead" style="margin-top:var(--space-6)">Spreker: Jelle Roozenburg (Aanmelder.nl)</p>
-        <p>Op maandag 7 december verwelkomen we Jelle Roozenburg van Aanmelder.nl bij de ICT-Kring Delft. Hij neemt ons mee in zijn ondernemersavontuur: het verhaal achter het bedrijf, de keuzes onderweg en de lessen die hij heeft geleerd. Een mooie aanleiding om ervaringen uit te wisselen en met elkaar in gesprek te gaan over ondernemen.</p>
+        <!-- Deze sectie wordt automatisch gevuld vanuit agenda.json (zie agenda.js). De tekst hieronder is de terugval zonder JavaScript. -->
+        <p class="date-big"><span id="bijeenkomst-datum">Maandag 4 januari · Nieuwjaarsborrel</span><small>17.00 – 19.00 uur · Vakwerkhuis, Delft</small></p>
+        <p class="lead" id="bijeenkomst-spreker" style="margin-top:var(--space-6)" hidden></p>
+        <p id="bijeenkomst-omschrijving">We beginnen het nieuwe jaar met de nieuwjaarsborrel. Een mooie gelegenheid om bij te praten, nieuwe deelnemers te ontmoeten en samen te proosten op het nieuwe jaar.</p>
+        <p id="bijeenkomst-bericht" hidden><a href="#berichten">Lees de aankondiging</a></p>
         <div class="note"><p>Aanmelden is niet nodig. Iedereen is welkom, en een collega-ondernemer meenemen mag altijd. Lees vooraf wat is inbegrepen bij <a href="#deelname-kosten">deelname en kosten</a>.</p></div>
         <div class="after">
           <h3>Daarna</h3>
-          <p style="margin:0"><strong>Maandag 4 januari</strong> · Nieuwjaarsborrel</p>
+          <p style="margin:0" id="bijeenkomst-daarna"><strong>Maandag 1 februari</strong> · Bedrijfsbezoek bij Prime Vision</p>
           <p style="margin:var(--space-3) 0 0"><a class="btn primary" href="bijeenkomsten.ics" download>Zet alle maandagen in je agenda</a></p>
         </div>
       </div>
@@ -205,6 +207,7 @@
     <span>© 2026 Stichting ICT-Kring Delft · KvK 27257566</span>
   </div>
 </footer>
+<script src="agenda.js" defer></script>
 <script data-pplx-inline-edit>
 (function () {
   if (window === window.top) return;
